@@ -1,5 +1,5 @@
-// style.css import
-import '/src/css/style.css'; 
+import '/src/css/global.css';
+import '/src/css/layout.css';
 
 import { setupRoverControls } from '/src/js/roverControls.js';
 import { setupCommandTerminal, updateCommandTerminal } from './commandTerminal.js';

@@ -51,15 +51,17 @@ function sendToGodot(direction)
     }
 
     const directions = {
-        forward: 'forward',
-        backward: 'backward',
-        left: 'left',
-        right: 'right'
+        forward: 'move_forward',
+        backward: 'move_backward',
+        left: 'move_left',
+        right: 'move_right'
     };
 
     Object.entries(directions).forEach(([buttonId, direction]) => {
         const button = document.getElementById(buttonId);
 
+        if (!button) return;
+        
         button.addEventListener('pointerdown', (event) => {
             button.setPointerCapture(event.pointerId);
             sendToGodot(direction);

@@ -14,8 +14,8 @@ const view = new EditorView({
 
 
 /*
- * Sets up the terminal expand/collapse button.
- */
+Sets up the terminal expand/collapse button.
+*/
 export function setupCommandTerminal()
 {
     const expandButton = document.getElementById('expand-terminal');
@@ -37,8 +37,8 @@ export function setupCommandTerminal()
 }
 
 /*
- * Updates the terminal when a rover command is selected.
- */
+ Updates the terminal when a rover command is selected.
+*/
 export function updateCommandTerminal(direction, command)
 {
     const nameDisplay = document.getElementById('command-name');
